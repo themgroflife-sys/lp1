@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="ja" class="lang-ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>閉店のご案内｜しゃぶしゃぶ温野菜 八丁堀店 → 姉妹店へ</title>
+  <meta name="description" content="しゃぶしゃぶ温野菜 八丁堀店は2026年6月30日をもちまして閉店いたします。長年のご愛顧に感謝申し上げます。引き続き、姉妹店にてお待ちしております。">
+  <meta property="og:title" content="閉店のご案内｜しゃぶしゃぶ温野菜 八丁堀店">
+  <meta property="og:description" content="長年のご愛顧に感謝申し上げます。閉店後は姉妹店にてお待ちしております。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1557872943-16a5ac26437e?w=1200&h=630&fit=crop">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind.config.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ========================================
+  固定ヘッダー
+======================================== -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-stone-300 shadow-sm" id="site-header">
+  <div class="max-w-6xl mx-auto px-8 h-[60px] flex items-center justify-between">
+    <div>
+      <img src="img/logo.png" alt="しゃぶしゃぶ温野菜" class="h-8 w-auto">
+    </div>
+    <div class="flex items-center gap-2">
+      <div id="lang-toggle" class="flex items-center border border-stone-300 rounded-lg overflow-hidden transition-colors">
+        <button onclick="setLang('ja')" id="lang-ja-label" class="px-2 py-1.5 transition-colors">JP</button>
+        <span class="text-stone-300 select-none">|</span>
+        <button onclick="setLang('en')" id="lang-en-label" class="px-2 py-1.5 transition-colors">EN</button>
+        <span class="text-stone-300 select-none">|</span>
+        <button onclick="setLang('zh')" id="lang-zh-label" class="px-2 py-1.5 transition-colors">中</button>
+      </div>
+      <a href="tel:0333520001"
+         class="hidden md:flex items-center gap-1 bg-stone-800 text-white text-xs font-bold px-3 py-2 rounded-lg">
+        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+        </svg>
+        <span class="ja-only">電話</span><span class="en-only">Call</span>
+      </a>
+      <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener"
+         class="hidden md:flex items-center gap-1 bg-[#06C755] text-white text-xs font-bold px-3 py-2 rounded-lg">
+        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M24 10.304c0-5.369-5.383-9.738-12-9.738C5.384.566 0 4.935 0 10.304c0 4.814 4.269 8.846 10.036 9.608.39.084.922.258 1.057.592.121.303.079.778.039 1.085l-.171 1.027c-.053.303-.242 1.186 1.039.647 1.281-.54 6.911-4.069 9.428-6.967C23.167 14.296 24 12.36 24 10.304z"/>
+        </svg>
+        LINE
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ========================================
+  お知らせバナー
+======================================== -->
+<div class="ja-only bg-stone-800 text-white py-2.5 px-4 text-center text-sm">
+  <span class="mr-1.5">📢</span>
+  <strong>最終営業日：2026年6月30日（火）</strong>
+  <a href="#closure-notice" class="ml-3 underline text-amber-300 text-xs hover:text-amber-200">詳細を見る</a>
+</div>
+
+<!-- ========================================
+  ファーストビュー
+======================================== -->
+<section class="ja-only hero-bg min-h-[88vh] flex flex-col justify-center items-center text-center px-6 relative">
+
+  <!-- スライド背景 -->
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image:url('img/AdobeStock_53741142_Preview.jpeg')"></div>
+    <div class="hero-slide" style="background-image:url('img/AdobeStock_403978953_Preview.jpeg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="relative z-10 w-full max-w-md md:max-w-2xl mx-auto md:mx-0 md:ml-[10%] text-white text-center md:text-left">
+
+    <!-- 閉店カウントダウンバッジ -->
+    <div class="inline-flex items-center gap-2 closure-badge text-white text-xs font-bold px-5 py-2 rounded-full mb-7 shadow-lg">
+      <span>閉店まであと</span>
+      <span id="days-remaining" class="text-xl font-black">—</span>
+      <span>日</span>
+    </div>
+
+    <!-- 見出し -->
+    <h1 class="font-mincho text-[28px] md:text-5xl leading-[1.8] mb-5 tracking-wide drop-shadow">
+      長年のご愛顧に、<br>
+      <span class="text-amber-300">心より感謝</span>申し上げます。
+    </h1>
+
+    <!-- 説明文 -->
+    <p class="text-sm md:text-lg leading-8 text-stone-200 mb-9 drop-shadow">
+      2026年6月30日をもちまして、<br>
+      しゃぶしゃぶ温野菜 八丁堀店は閉店いたします。<br>
+      長年の想いを、姉妹店へ受け継いでまいります。
+    </p>
+
+    <!-- CTA -->
+    <div class="flex flex-col md:flex-row gap-3 max-w-sm md:max-w-none mx-auto md:mx-0">
+      <a href="#sister-intro" class="cta-btn btn-gold">
+        ▶&ensp;姉妹店を見る
+      </a>
+      <a href="#access" class="cta-btn btn-ghost">
+        📍&ensp;アクセスを確認する
+      </a>
+    </div>
+  </div>
+
+  <!-- スクロール矢印 -->
+  <div class="absolute bottom-7 left-1/2 -translate-x-1/2 animate-bounce opacity-70 z-10">
+    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ========================================
+  閉店のご案内
+======================================== -->
+<section id="closure-notice" class="ja-only py-20 md:py-28 px-5" style="background:#0D0A06;">
+  <div class="max-w-lg md:max-w-4xl mx-auto text-center reveal">
+
+    <div class="lux-divider mb-8">
+      <span class="sec-en" style="color:#C9A844; letter-spacing:0.3em;">Important Notice</span>
+    </div>
+    <h2 class="font-mincho text-3xl md:text-4xl text-white tracking-widest mb-12">閉店のご案内</h2>
+
+    <div class="text-left border border-[#C9A844]/30 md:rounded-xl p-8 md:p-14 md:flex md:gap-16 md:items-start" style="background:rgba(201,168,68,0.04);">
+
+      <!-- 日付 -->
+      <div class="text-center md:text-left mb-8 md:mb-0 md:flex-shrink-0 pb-8 border-b border-[#C9A844]/20 md:border-b-0 md:pb-0 md:border-r md:pr-16">
+        <p class="text-xs tracking-[0.3em] mb-3" style="color:#C9A844;">最終営業日</p>
+        <p class="font-mincho text-4xl md:text-6xl font-bold text-white leading-tight">2026年<br>6月30日</p>
+        <p class="text-sm mt-3 tracking-widest" style="color:#C9A844;">火曜日</p>
+      </div>
+
+      <!-- テキスト -->
+      <div class="md:flex-1">
+        <p class="text-sm md:text-base leading-9 text-stone-300 mb-8">
+          誠に勝手ながら、<strong class="text-white">2026年6月30日（火）</strong>をもちまして<br>
+          「<strong class="text-white">しゃぶしゃぶ温野菜 八丁堀店</strong>」は閉店いたします。<br><br>
+          開業以来、長年にわたり多くのお客さまにご来店いただき、
+          誠にありがとうございました。スタッフ一同、皆さまからの
+          温かいご支援に深く感謝しております。
+        </p>
+        <div class="pt-8 border-t border-[#C9A844]/20">
+          <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-line">
+            📩&ensp;LINEで続報を受け取る
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  閉店理由
+======================================== -->
+<section class="ja-only py-20 md:py-24 px-5 bg-[#FAF7F2]">
+  <div class="max-w-lg md:max-w-4xl mx-auto reveal">
+
+    <div class="lux-divider mb-8">
+      <span class="sec-en">Why We're Closing</span>
+    </div>
+    <h2 class="font-mincho text-2xl md:text-3xl text-center text-stone-900 tracking-widest mb-12">閉店の理由について</h2>
+
+    <div class="border-l-2 border-[#C9A844] pl-8 md:pl-14 py-2 md:flex md:items-center md:gap-16">
+      <div class="md:flex-1">
+        <p class="text-xs tracking-[0.25em] text-[#9B7235] mb-4 uppercase">Reason</p>
+        <h3 class="font-mincho text-xl md:text-2xl font-bold text-stone-900 mb-6">ビルの建替えに伴う閉店です</h3>
+        <p class="text-sm md:text-base leading-9 text-stone-600">
+          今回の閉店は、入居ビルの建替え工事に伴うものです。
+          経営状況や食の品質に問題があるわけではございません。<br><br>
+          長年ご愛顧いただいたこの場所を離れることは、
+          私たちにとっても大変残念ですが、
+          引き続き姉妹店にて皆さまをお迎えしてまいります。
+        </p>
+      </div>
+      <div class="hidden md:block flex-shrink-0 select-none" aria-hidden="true">
+        <p class="font-mincho font-bold leading-none text-[#C9A844]" style="font-size:160px; opacity:0.07;">建</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  長年の感謝
+======================================== -->
+<section class="ja-only py-20 md:py-28 px-5" style="background:#0D0A06;">
+  <div class="max-w-lg md:max-w-4xl mx-auto text-center reveal">
+
+    <div class="lux-divider mb-8">
+      <span class="sec-en" style="color:#C9A844; letter-spacing:0.3em;">With Gratitude</span>
+    </div>
+    <h2 class="font-mincho text-3xl md:text-4xl text-white tracking-widest mb-12">長年のご愛顧に、<br class="md:hidden">感謝を込めて</h2>
+
+    <div class="border border-[#C9A844]/30 p-8 md:p-14 text-left md:flex md:gap-12 md:items-start" style="background:rgba(201,168,68,0.04);">
+
+      <!-- 写真 -->
+      <div class="flex-shrink-0 mb-8 md:mb-0 text-center md:text-left">
+        <div class="w-24 h-24 md:w-32 md:h-32 mx-auto md:mx-0 rounded-full overflow-hidden" style="box-shadow:0 0 0 2px #C9A844, 0 0 0 5px rgba(201,168,68,0.15);">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=200&q=80" alt="店長" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <!-- 引用 -->
+      <div class="md:flex-1">
+        <p class="font-mincho text-6xl leading-none mb-2 select-none" style="color:#C9A844; opacity:0.35;" aria-hidden="true">「</p>
+        <blockquote class="font-mincho text-sm md:text-base leading-9 text-stone-300">
+          長年、皆さまに育てていただきました。<br><br>
+          厨房から見えるお客さまの笑顔、記念日のサプライズ、
+          海を越えてお越しいただいた方々——
+          そのすべてが私たちの誇りであり、宝です。<br><br>
+          このたびはビルの建替えというやむを得ない事情でのご案内と
+          なりましたが、味と心意気は、姉妹店に
+          確かに引き継いでまいります。<br><br>
+          どうか、変わらぬご愛顧をよろしくお願いいたします。
+        </blockquote>
+        <p class="mt-6 text-right text-sm text-stone-400 tracking-wider">
+          — 店長&ensp;<span class="font-mincho font-bold text-stone-200">〇〇 〇〇</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 flex justify-center">
+      <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-line" style="max-width:320px;">
+        📩&ensp;LINEで最新情報を受け取る
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  口コミ・評価
+======================================== -->
+<section class="ja-only bg-warm-mid py-16 px-5">
+  <div class="max-w-lg md:max-w-5xl mx-auto reveal">
+    <p class="sec-en text-center mb-2">Google Reviews</p>
+    <h2 class="font-mincho text-xl text-center mb-5">お客さまの声</h2>
+
+    <div class="flex items-center justify-center gap-2 mb-8">
+      <span class="text-amber-400 text-2xl tracking-tight">★★★★★</span>
+      <span class="font-bold text-2xl text-stone-800">4.5</span>
+      <span class="text-stone-500 text-xs">（Google クチコミ）</span>
+    </div>
+
+    <div class="space-y-4 md:space-y-0 md:grid md:grid-cols-3 md:gap-5">
+      <div class="review-card bg-white rounded-xl p-5 shadow-sm">
+        <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+        <p class="text-sm leading-7 text-stone-700 italic">
+          「何度来ても飽きない。素材の良さと丁寧な仕事が伝わる一軒です。新宿でこのレベルはなかなかない。」
+        </p>
+        <p class="mt-2 text-xs text-stone-400">— S. Yamamoto（Google クチコミ）</p>
+      </div>
+      <div class="review-card bg-white rounded-xl p-5 shadow-sm">
+        <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+        <p class="text-sm leading-7 text-stone-700 italic">
+          「接待でよく使っています。味・サービス・雰囲気すべてが一流。上司も毎回大満足です。」
+        </p>
+        <p class="mt-2 text-xs text-stone-400">— K. Tanaka（Google クチコミ）</p>
+      </div>
+      <div class="review-card bg-white rounded-xl p-5 shadow-sm">
+        <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+        <p class="text-sm leading-7 text-stone-700 italic">
+          "Every time I visit Tokyo for business, this is my first dinner stop. Authentic, refined, and incredibly warm service."
+        </p>
+        <p class="mt-2 text-xs text-stone-400">— James R.（Google クチコミ）</p>
+      </div>
+    </div>
+
+    <div class="mt-6 text-center">
+      <a href="https://g.page/matsuzuki-shinjuku/review" target="_blank" rel="noopener"
+         class="text-amber-700 text-sm underline hover:text-amber-600">
+        Google でクチコミをすべて見る →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  姉妹店のご紹介
+======================================== -->
+<section id="sister-intro" class="ja-only bg-warm py-16 px-5">
+  <div class="max-w-lg md:max-w-5xl mx-auto reveal">
+    <p class="sec-en text-center mb-2">Our Sister Restaurant</p>
+    <h2 class="font-mincho text-2xl text-center gold-line">体験の継続先を<br class="md:hidden">ご案内します</h2>
+
+    <!-- 姉妹店写真 + 情報カード PC用ラッパー -->
+    <div class="md:grid md:grid-cols-2 md:gap-8 md:items-start mt-9">
+    <!-- 姉妹店写真 -->
+    <div class="rounded-2xl overflow-hidden shadow-lg sister-img h-56 md:h-full w-full md:min-h-[400px]"></div>
+
+    <!-- 姉妹店情報 -->
+    <div class="bg-white rounded-2xl p-6 shadow-sm mt-4 md:mt-0">
+      <h3 class="font-mincho text-xl font-bold mb-1">しゃぶしゃぶ温野菜 門前仲町店</h3>
+      <div class="flex items-center gap-1 mb-5">
+        <span class="text-amber-400 text-sm">★★★★☆</span>
+        <span class="font-bold text-sm ml-1">4.6</span>
+        <span class="text-stone-400 text-xs ml-1">（ホットペッパー）</span>
+      </div>
+
+      <div class="space-y-3 mb-5">
+        <div class="flex items-start gap-2">
+          <span class="text-green-500 font-bold text-sm flex-shrink-0">✅</span>
+          <span class="text-sm text-stone-700">新宿店と同じシェフが腕を振るう本格和食</span>
+        </div>
+        <div class="flex items-start gap-2">
+          <span class="text-green-500 font-bold text-sm flex-shrink-0">✅</span>
+          <span class="text-sm text-stone-700">豊洲市場直送の厳選食材・地元農家直仕入れ</span>
+        </div>
+        <div class="flex items-start gap-2">
+          <span class="text-green-500 font-bold text-sm flex-shrink-0">✅</span>
+          <span class="text-sm text-stone-700">接待・記念日・個室対応も充実</span>
+        </div>
+      </div>
+
+      <div class="border-t border-stone-100 pt-4 space-y-2 text-sm text-stone-600">
+        <div class="flex gap-2">
+          <span class="w-14 flex-shrink-0 text-stone-400 text-xs pt-0.5">住所</span>
+          <span>〒135-0048 東京都江東区門前仲町2-3-8<br>常陸屋ビル 2F</span>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-14 flex-shrink-0 text-stone-400 text-xs pt-0.5">営業時間</span>
+          <span>17:00〜23:00（L.O. 22:30）</span>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-14 flex-shrink-0 text-stone-400 text-xs pt-0.5">定休日</span>
+          <span>年中無休</span>
+        </div>
+        <div class="flex gap-2">
+          <span class="w-14 flex-shrink-0 text-stone-400 text-xs pt-0.5">電話</span>
+          <a href="tel:0356462029" class="text-amber-700 underline">03-5646-2029</a>
+        </div>
+      </div>
+    </div>
+    </div><!-- /.md:grid ラッパー end -->
+
+    <div class="flex flex-col md:flex-row gap-3 mt-5">
+      <a href="#reservation" class="cta-btn btn-gold">▶&ensp;姉妹店を予約する</a>
+      <a href="https://goo.gl/maps/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-outline">
+        📍&ensp;Google マップで見る
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  引き継がれる価値
+======================================== -->
+<section class="ja-only py-20 md:py-28 px-5" style="background:#0F0C07;">
+  <div class="max-w-lg md:max-w-5xl mx-auto reveal">
+
+    <div class="lux-divider mb-8">
+      <span class="sec-en" style="color:#C9A844; letter-spacing:0.3em;">What Continues</span>
+    </div>
+    <h2 class="font-mincho text-3xl md:text-4xl text-center text-white tracking-widest mb-4">引き継がれる<br>変わらぬ価値</h2>
+    <p class="text-sm text-stone-400 text-center mt-4 mb-14 tracking-wider">姉妹店でも、同じこだわりと温もりを。</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-px" style="background:rgba(201,168,68,0.12);">
+      <div class="p-8 md:p-10" style="background:#1A1208;">
+        <p class="gold-num">01</p>
+        <p class="text-[#C9A844] text-lg mb-4">—</p>
+        <p class="font-mincho font-bold text-white text-base mb-3">同じスタッフがお迎えします</p>
+        <p class="text-sm text-stone-400 leading-7">八丁堀店でご好評のスタッフが、姉妹店にてお客さまをお迎えします。</p>
+      </div>
+      <div class="p-8 md:p-10" style="background:#1A1208;">
+        <p class="gold-num">04</p>
+        <p class="text-[#C9A844] text-lg mb-4">—</p>
+        <p class="font-mincho font-bold text-white text-base mb-3">個室・接待も充実</p>
+        <p class="text-sm text-stone-400 leading-7">大切な席でも安心のプライベート空間。接待・記念日・特別な場面でも変わらぬご対応を。</p>
+      </div>
+      <div class="p-8 md:p-10" style="background:#1A1208;">
+        <p class="gold-num">05</p>
+        <p class="text-[#C9A844] text-lg mb-4">—</p>
+        <p class="font-mincho font-bold text-white text-base mb-3">海外のお客さまも安心</p>
+        <p class="text-sm text-stone-400 leading-7">英語対応スタッフを配置。インバウンドのお客さまにも温かくお迎えします。</p>
+      </div>
+    </div>
+
+    <div class="mt-12 flex justify-center">
+      <a href="#reservation" class="cta-btn btn-gold" style="max-width:280px;">▶&ensp;姉妹店を予約する</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  既存顧客特典
+======================================== -->
+<section id="benefit" class="ja-only bg-warm py-16 px-5">
+  <div class="max-w-lg md:max-w-4xl mx-auto reveal">
+    <p class="sec-en text-center mb-2">Special Offer</p>
+    <h2 class="font-mincho text-2xl text-center gold-line">ご来店の皆さまへ<br>感謝の特典</h2>
+
+    <div class="mt-9 benefit-box rounded-2xl p-7 md:p-10 md:flex md:gap-12 md:items-start">
+      <div class="md:flex-1">
+        <div class="text-center text-4xl mb-4">🎁</div>
+        <h3 class="font-mincho text-xl text-center font-bold mb-2">姉妹店ご来店特典</h3>
+        <p class="text-center text-amber-700 font-bold text-lg mb-5">
+          LINE登録でお通し1品サービス
+        </p>
+        <hr class="border-amber-200 mb-5">
+        <ul class="text-sm text-stone-700 space-y-2.5 mb-6">
+          <li class="flex items-start gap-2">
+            <span class="text-amber-600 flex-shrink-0">◆</span>
+            LINE にご登録の上、ご来店時にご提示ください
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-amber-600 flex-shrink-0">◆</span>
+            対象店舗：しゃぶしゃぶ温野菜 門前仲町店
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-amber-600 flex-shrink-0">◆</span>
+            有効期限：2026年9月30日まで
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-amber-600 flex-shrink-0">◆</span>
+            お1人様1回限り（同伴者不問）
+          </li>
+        </ul>
+      </div>
+      <div class="md:w-64 md:flex-shrink-0 md:pt-2">
+        <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-line">
+          🎁&ensp;LINE で特典を受け取る
+        </a>
+        <div class="mt-3">
+          <a href="#reservation" class="cta-btn btn-outline">▶&ensp;姉妹店を予約する</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  LINE登録
+======================================== -->
+<section id="line-section" class="ja-only py-20 md:py-24 px-5 bg-[#FAF7F2]">
+  <div class="max-w-lg md:max-w-4xl mx-auto reveal">
+
+    <div class="lux-divider mb-8">
+      <span class="sec-en">Stay Connected</span>
+    </div>
+    <h2 class="font-mincho text-2xl md:text-3xl text-center text-stone-900 tracking-widest mb-12">最新情報を<br class="md:hidden">いち早くお届けします</h2>
+
+    <div class="md:flex md:items-start md:gap-16">
+
+      <!-- 左：リスト -->
+      <div class="md:flex-1 mb-12 md:mb-0 border-t border-stone-200">
+        <div class="flex items-start gap-6 py-6 border-b border-stone-200">
+          <span class="font-mincho text-xs tracking-[0.2em] text-[#9B7235] pt-0.5 flex-shrink-0">01</span>
+          <div>
+            <p class="font-bold text-sm text-stone-900 mb-1">姉妹店の最新情報</p>
+            <p class="text-xs text-stone-500 leading-6">新メニュー・イベント・期間限定情報をいち早くお届けします。</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-6 py-6 border-b border-stone-200">
+          <span class="font-mincho text-xs tracking-[0.2em] text-[#9B7235] pt-0.5 flex-shrink-0">02</span>
+          <div>
+            <p class="font-bold text-sm text-stone-900 mb-1">特典・クーポン配信</p>
+            <p class="text-xs text-stone-500 leading-6">LINE会員限定のお得なクーポンや特典をご用意しています。</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-6 py-6 border-b border-stone-200">
+          <span class="font-mincho text-xs tracking-[0.2em] text-[#9B7235] pt-0.5 flex-shrink-0">03</span>
+          <div>
+            <p class="font-bold text-sm text-stone-900 mb-1">営業時間変更のお知らせ</p>
+            <p class="text-xs text-stone-500 leading-6">臨時休業や時間変更などの重要なお知らせをリアルタイムでご連絡します。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右：QR + CTA -->
+      <div class="flex-shrink-0 text-center">
+        <div class="w-40 h-40 mx-auto mb-6 flex items-center justify-center border border-stone-200 bg-white">
+          <div>
+            <div class="text-5xl mb-1">📱</div>
+            <p class="text-xs text-stone-400">QRコード</p>
+          </div>
+        </div>
+        <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-line" style="max-width:240px;">
+          📩&ensp;LINE で友だち追加する
+        </a>
+        <p class="text-xs text-stone-400 mt-3">登録無料 · いつでも解除可能</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  予約・外部媒体導線
+======================================== -->
+<section id="reservation" class="ja-only bg-warm py-16 px-5">
+  <div class="max-w-lg md:max-w-3xl mx-auto reveal">
+    <p class="sec-en text-center mb-2">Make a Reservation</p>
+    <h2 class="font-mincho text-2xl text-center gold-line">ご予約はこちらから</h2>
+    <p class="text-sm text-stone-500 text-center mt-5 mb-8">
+      しゃぶしゃぶ温野菜 門前仲町店へのご予約は<br>以下の方法でご利用いただけます。
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+      <a href="https://r.gnavi.co.jp/crjj662z0000/" target="_blank" rel="noopener" class="cta-btn btn-gurunavi">
+        🍽️&ensp;ぐるなびで予約する
+      </a>
+      <a href="https://www.hotpepper.jp/strJ000031880/" target="_blank" rel="noopener" class="cta-btn btn-hotpepper">
+        🍴&ensp;ホットペッパーで予約する
+      </a>
+      <a href="tel:0356462029" class="cta-btn btn-dark">
+        📞&ensp;電話で予約する（03-5646-2029）
+      </a>
+    </div>
+    <p class="text-xs text-stone-400 text-center mt-4 leading-5">
+      電話受付：17:00〜22:30（年中無休）
+    </p>
+  </div>
+</section>
+
+<!-- ========================================
+  アクセス
+======================================== -->
+<section id="access" class="ja-only bg-warm-mid py-16 px-5">
+  <div class="max-w-lg md:max-w-5xl mx-auto reveal">
+    <p class="sec-en text-center mb-2">Access</p>
+    <h2 class="font-mincho text-2xl text-center gold-line">姉妹店へのアクセス</h2>
+
+    <!-- Googleマップ + 情報カード PC用ラッパー -->
+    <div class="md:grid md:grid-cols-2 md:gap-8 md:items-start mt-9">
+    <!-- Googleマップ埋め込み -->
+    <div class="rounded-2xl overflow-hidden shadow-md h-64 md:h-full md:min-h-[400px]">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.2093397802164!2d139.7955853!3d35.6718471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188912f6ee41fb%3A0xf2d00ca1334f176a!2z44GX44KD44G244GX44KD44G25rip6YeO6I-cIOmWgOWJjeS7sueUuuW6lyDlgIvlrqQg6Y2LIOWSjOeJmyDjgZnjgY3nhLzjgY0!5e0!3m2!1sja!2sjp!4v1774529715691!5m2!1sja!2sjp"
+              width="100%" height="100%" style="border:0; display:block; min-height:256px;"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="bg-white rounded-2xl p-6 shadow-sm space-y-4 text-sm text-stone-700 mt-4 md:mt-0">
+      <div class="flex items-start gap-3">
+        <span class="text-lg flex-shrink-0">📍</span>
+        <div>
+          <p class="font-bold text-xs text-stone-400 mb-0.5">住所</p>
+          〒135-0048 東京都江東区門前仲町2-3-8<br>常陸屋ビル 2F
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-lg flex-shrink-0">🚃</span>
+        <div>
+          <p class="font-bold text-xs text-stone-400 mb-0.5">最寄り駅</p>
+          門前仲町駅（東京メトロ東西線・都営大江戸線）徒歩2分
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-lg flex-shrink-0">⏰</span>
+        <div>
+          <p class="font-bold text-xs text-stone-400 mb-0.5">営業時間</p>
+          17:00〜23:00（L.O. 22:30）<br>
+          ※ランチ営業なし
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-lg flex-shrink-0">🗓️</span>
+        <div>
+          <p class="font-bold text-xs text-stone-400 mb-0.5">定休日</p>年中無休
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-lg flex-shrink-0">📞</span>
+        <div>
+          <p class="font-bold text-xs text-stone-400 mb-0.5">電話番号</p>
+          <a href="tel:0356462029" class="text-amber-700 underline">03-5646-2029</a>
+        </div>
+      </div>
+    </div>
+    </div><!-- /.md:grid ラッパー end -->
+
+    <div class="flex flex-col md:flex-row gap-3 mt-5">
+      <a href="https://goo.gl/maps/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-gold">
+        📍&ensp;Google マップで開く
+      </a>
+      <a href="tel:0356462029" class="cta-btn btn-outline">
+        📞&ensp;電話する（03-5646-2029）
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  英語案内セクション
+======================================== -->
+<section id="english" class="en-only english-section py-20 md:py-28 px-5 md:px-10">
+  <div class="max-w-lg md:max-w-5xl mx-auto reveal">
+    <div class="text-center mb-8">
+      <span class="text-xl mr-2">🇬🇧</span>
+      <span class="text-xs tracking-widest uppercase text-stone-400 font-light">English Information</span>
+    </div>
+    <h2 class="font-mincho text-2xl md:text-3xl text-center text-white mb-9 leading-relaxed">
+      Notice of Closure &amp;<br>Our Sister Restaurant
+    </h2>
+
+    <div class="space-y-4 md:space-y-0 md:grid md:grid-cols-2 md:gap-4 text-sm text-stone-300 leading-8">
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">📋 Closure Notice</h3>
+        <p>
+          <strong class="text-amber-300">Onyasai Shabu-Shabu Hatchobori</strong> will permanently close on
+          <strong class="text-white">June 30, 2026</strong>.
+          We sincerely thank all of our guests — both local and international —
+          for your many years of warm support.
+        </p>
+      </div>
+
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">🏢 Why We're Closing</h3>
+        <p>
+          Our closure is due to the scheduled
+          <strong class="text-white">redevelopment of the building</strong> we currently occupy.
+          This is entirely unrelated to our food quality or service.
+          We are proud of what we've built here over the years.
+        </p>
+      </div>
+
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">🍱 Our Sister Restaurant</h3>
+        <p>
+          Our sister restaurant,
+          <strong class="text-amber-300">Onyasai Shabu-Shabu Monzen-nakacho</strong>,
+          carries on everything we love — the same chefs, the same seasonal ingredients,
+          and the same warm hospitality.
+          <strong class="text-white">Hotpepper rating: ★ 4.6</strong>
+        </p>
+      </div>
+
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">📍 Access</h3>
+        <p>
+          2-3-8 Monzen-nakacho, Koto-ku, Tokyo / Hitachiya Bldg. 2F<br>
+          <span class="text-amber-300">2-min walk from Monzen-nakacho Station</span><br>
+          Hours: 17:00–23:00 (L.O. 22:30) &nbsp;|&nbsp; Open year-round
+        </p>
+      </div>
+
+      <div class="bg-amber-900/30 border border-amber-600/30 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">🎁 Welcome Offer for Loyal Guests</h3>
+        <p>
+          Register on LINE and receive a
+          <strong class="text-amber-300">complimentary appetizer</strong>
+          on your first visit to the sister restaurant.
+          Present this page upon arrival.
+          Valid until <strong class="text-white">September 30, 2026</strong>.
+        </p>
+      </div>
+    </div>
+
+    <!-- English FAQ -->
+    <div class="mt-8 bg-white/6 rounded-xl p-5">
+      <h3 class="text-white font-bold mb-4">❓ FAQ (English)</h3>
+      <div class="space-y-4 text-sm text-stone-300 leading-7">
+        <div>
+          <p class="text-white font-semibold">Q. When is the last day of business?</p>
+          <p>Our final day of service is June 30, 2026. We are open regular hours until then.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. Can I still enjoy the same food?</p>
+          <p>Absolutely. Our sister restaurant in Shibuya serves the same cuisine with the same care. We'd love to see you there.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. How do I make a reservation?</p>
+          <p>You can reserve online via Gurunavi / Hot Pepper, or call us at 03-5646-2029.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. Is English spoken at the sister restaurant?</p>
+          <p>Yes, English-speaking staff are available. We warmly welcome international guests.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. How do I get there?</p>
+          <p>Take the Tokyo Metro Tozai Line or Toei Oedo Line to Monzen-nakacho Station — the restaurant is a 2-minute walk. See the map section above for details.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-3 mt-8">
+      <a href="#reservation" class="cta-btn btn-gold">
+        ▶&ensp;Visit Our Sister Restaurant
+      </a>
+      <a href="https://goo.gl/maps/XXXXXXX" target="_blank" rel="noopener"
+         class="cta-btn btn-ghost">
+        📍&ensp;View on Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  中国語案内セクション
+======================================== -->
+<section id="chinese" class="zh-only english-section py-20 md:py-28 px-5 md:px-10">
+  <div class="max-w-lg md:max-w-5xl mx-auto reveal">
+    <div class="text-center mb-8">
+      <span class="text-xl mr-2">🇨🇳</span>
+      <span class="text-xs tracking-widest uppercase text-stone-400 font-light">中文信息</span>
+    </div>
+    <h2 class="font-mincho text-2xl md:text-3xl text-center text-white mb-9 leading-relaxed">
+      关于闭店及姐妹店通知
+    </h2>
+
+    <div class="space-y-4 md:space-y-0 md:grid md:grid-cols-2 md:gap-4 text-sm text-stone-300 leading-8">
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">📋 闭店通知</h3>
+        <p>
+          <strong class="text-amber-300">涮涮锅温野菜 八丁堀店</strong> 将于
+          <strong class="text-white">2026年6月30日</strong> 正式闭店。
+          衷心感谢各位顾客多年来的惠顾与支持，我们对此深表感激。
+        </p>
+      </div>
+
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">🏢 闭店原因</h3>
+        <p>
+          此次闭店是由于所在<strong class="text-white">大楼进行重建工程</strong>所致，
+          与本店的经营状况及菜品质量完全无关。
+          我们对在此服务多年深感自豪，由衷感谢大家的厚爱。
+        </p>
+      </div>
+
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">🍲 关于姐妹店</h3>
+        <p>
+          我们的姐妹店
+          <strong class="text-amber-300">涮涮锅温野菜 门前仲町店</strong>
+          将继续为您提供同样的美味——相同的厨师、相同的时令食材，以及一如既往的热情服务。
+          <strong class="text-white">ホットペッパー评价：★ 4.6</strong>
+        </p>
+      </div>
+
+      <div class="bg-white/6 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">📍 前往方式</h3>
+        <p>
+          东京都江东区门前仲町2-3-8 常陆屋大厦 2F<br>
+          <span class="text-amber-300">距门前仲町站步行约2分钟</span><br>
+          营业时间：17:00–23:00（最后点餐 22:30）&nbsp;|&nbsp; 全年无休
+        </p>
+      </div>
+
+      <div class="bg-amber-900/30 border border-amber-600/30 rounded-xl p-5">
+        <h3 class="text-white font-bold mb-3">🎁 老顾客专属优惠</h3>
+        <p>
+          注册LINE账号，首次光临姐妹店时即可获赠
+          <strong class="text-amber-300">免费小菜一份</strong>。
+          到店时出示本页面即可享受优惠。
+          有效期至 <strong class="text-white">2026年9月30日</strong>。
+        </p>
+      </div>
+    </div>
+
+    <!-- 中文 FAQ -->
+    <div class="mt-8 bg-white/6 rounded-xl p-5">
+      <h3 class="text-white font-bold mb-4">❓ 常见问题</h3>
+      <div class="space-y-4 text-sm text-stone-300 leading-7">
+        <div>
+          <p class="text-white font-semibold">Q. 最后营业日是哪天？</p>
+          <p>最后营业日为2026年6月30日，届时将正常营业至闭店。</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. 闭店后还能吃到一样的料理吗？</p>
+          <p>当然可以。姐妹店将延续相同的厨师与食材，为您提供一如既往的美味涮涮锅。</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. 如何预约姐妹店？</p>
+          <p>可通过Gurunavi / Hot Pepper在线预约，或拨打 03-5646-2029 进行电话预约。</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. 姐妹店有中文服务吗？</p>
+          <p>店内配有可提供中文服务的员工，热诚欢迎来自海外的宾客。</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold">Q. 如何前往姐妹店？</p>
+          <p>乘坐东京Metro东西线或都营大江户线在门前仲町站下车，步行约2分钟即可到达。详情请参阅地图。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-3 mt-8">
+      <a href="#reservation" class="cta-btn btn-gold">
+        ▶&ensp;前往姐妹店预约
+      </a>
+      <a href="https://goo.gl/maps/XXXXXXX" target="_blank" rel="noopener"
+         class="cta-btn btn-ghost">
+        📍&ensp;在Google地图上查看
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  FAQ
+======================================== -->
+<section id="faq" class="ja-only bg-warm py-16 px-5">
+  <div class="max-w-lg mx-auto reveal">
+    <p class="sec-en text-center mb-2">FAQ</p>
+    <h2 class="font-mincho text-2xl text-center gold-line">よくあるご質問</h2>
+
+    <div class="mt-9 border-t border-stone-200">
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 閉店日はいつですか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            2026年6月30日（火曜日）が最終営業日です。それ以降のご来店はご対応できかねますのでご了承ください。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. なぜ閉店するのですか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            入居ビルの建替え工事に伴う閉店です。経営状況や食の品質に問題があるわけではございません。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 閉店後も同じ料理は食べられますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            はい。姉妹店「しゃぶしゃぶ温野菜 門前仲町店」にて、これまでと同じこだわりの料理をご提供しています。シェフ・食材仕入れ先も継続しています。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 姉妹店はどこにありますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            〒135-0048 東京都江東区門前仲町2-3-8 常陸屋ビル 2F です。門前仲町駅より徒歩2分です。本ページのアクセスセクションをご覧ください。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 姉妹店で予約はできますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            はい。ぐるなび・ホットペッパー・お電話にてご予約いただけます。本ページの「ご予約はこちら」ボタンからどうぞ。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 特典はいつまで使えますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            2026年9月30日まで有効です。LINE にご登録の上、ご来店時にご提示ください。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. スタッフは姉妹店に移りますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            はい。料理長をはじめ主要スタッフは××店に移籍し、引き続き皆さまをお迎えいたします。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 閉店前にもう一度来店できますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            はい。最終営業日の2026年6月30日（火）まで通常通り営業しております。ぜひお越しください。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. 閉店後もGoogleクチコミは見られますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            はい。Googleビジネスプロフィールは維持される予定です。ただし予約・問い合わせは姉妹店へお願いいたします。
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger w-full text-left py-5 flex items-start justify-between gap-3 focus:outline-none">
+          <span class="text-sm font-bold leading-6">Q. LINE登録後に何が届きますか？</span>
+          <svg class="faq-arrow w-5 h-5 text-stone-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-answer">
+          <p class="text-sm text-stone-600 leading-7 pb-5 pr-8">
+            姉妹店の最新情報・営業時間変更のお知らせ・特典クーポン等をご案内いたします。月に2〜3回程度の配信です。
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="mt-9 text-center">
+      <p class="text-sm text-stone-500 mb-4">その他のご不明点は LINE にてお問い合わせください</p>
+      <div class="max-w-xs mx-auto">
+        <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener" class="cta-btn btn-line">
+          📩&ensp;LINE で問い合わせる
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+  フッター
+======================================== -->
+<footer class="bg-stone-900 text-stone-300 py-12 px-5">
+  <div class="max-w-lg md:max-w-5xl mx-auto">
+    <div class="md:flex md:gap-16 md:items-start mb-8">
+
+      <div class="mb-8 md:mb-0 pb-8 border-b border-stone-700 md:border-b-0 md:pb-0 md:flex-1">
+        <p class="text-xs uppercase tracking-widest text-stone-500 mb-2">Closing</p>
+        <h3 class="font-mincho text-white text-lg mb-3">しゃぶしゃぶ温野菜 八丁堀店</h3>
+        <div class="text-sm space-y-1 text-stone-400">
+          <p>〒104-XXXX 東京都中央区八丁堀XX-XX XXXXXXX ビル XX F</p>
+          <p>TEL：<a href="tel:0333520001" class="hover:text-white transition-colors">03-3352-0001</a></p>
+          <p class="text-amber-400 font-bold mt-2">最終営業日：2026年6月30日（火）</p>
+        </div>
+      </div>
+
+      <div class="mb-8 md:mb-0 pb-8 border-b border-stone-700 md:border-b-0 md:pb-0 md:flex-1">
+        <p class="text-xs uppercase tracking-widest text-stone-500 mb-2">Sister Restaurant</p>
+        <h3 class="font-mincho text-white text-lg mb-3">しゃぶしゃぶ温野菜 門前仲町店</h3>
+        <div class="text-sm space-y-1 text-stone-400">
+          <p>〒135-0048 東京都江東区門前仲町2-3-8 常陸屋ビル 2F</p>
+          <p>TEL：<a href="tel:0356462029" class="hover:text-white transition-colors">03-5646-2029</a></p>
+          <p>営業：17:00〜23:00（L.O. 22:30）　定休：年中無休</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener"
+           class="bg-[#06C755] text-white text-xs font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">LINE</a>
+        <a href="https://r.gnavi.co.jp/crjj662z0000/" target="_blank" rel="noopener"
+           class="bg-[#E63C2F] text-white text-xs font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">ぐるなび</a>
+        <a href="https://www.hotpepper.jp/strJ000031880/" target="_blank" rel="noopener"
+           class="bg-[#FF6701] text-white text-xs font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">ホットペッパー</a>
+        <a href="#english"
+           class="ja-only bg-stone-600 text-white text-xs font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">English</a>
+        <a href="#chinese"
+           class="ja-only bg-stone-600 text-white text-xs font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">中文</a>
+      </div>
+
+    </div>
+
+    <p class="text-xs text-stone-600 text-center border-t border-stone-800 pt-6">
+      © 2026 しゃぶしゃぶ温野菜. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+<!-- ========================================
+  スティッキーCTA（スマホのみ）
+======================================== -->
+<div id="sticky-bar" class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-stone-300 shadow-[0_-2px_8px_rgba(0,0,0,0.08)]">
+  <div class="grid grid-cols-3 h-16">
+    <a href="tel:0356462029"
+       class="flex flex-col items-center justify-center gap-0.5 border-r border-stone-200 active:bg-stone-100">
+      <svg class="w-5 h-5 text-stone-700" fill="currentColor" viewBox="0 0 20 20">
+        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+      </svg>
+      <span class="text-xs text-stone-600 font-medium"><span class="ja-only">電話</span><span class="en-only">Call</span></span>
+    </a>
+    <a href="https://lin.ee/XXXXXXX" target="_blank" rel="noopener"
+       class="flex flex-col items-center justify-center gap-0.5 border-r border-stone-200 bg-[#06C755]/5 active:bg-[#06C755]/15">
+      <svg class="w-5 h-5 text-[#06C755]" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M24 10.304c0-5.369-5.383-9.738-12-9.738C5.384.566 0 4.935 0 10.304c0 4.814 4.269 8.846 10.036 9.608.39.084.922.258 1.057.592.121.303.079.778.039 1.085l-.171 1.027c-.053.303-.242 1.186 1.039.647 1.281-.54 6.911-4.069 9.428-6.967C23.167 14.296 24 12.36 24 10.304z"/>
+      </svg>
+      <span class="text-xs text-[#06C755] font-bold">LINE</span>
+    </a>
+    <a href="#reservation"
+       class="flex flex-col items-center justify-center gap-0.5 bg-amber-700 active:bg-amber-600">
+      <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+      </svg>
+      <span class="text-xs text-white font-bold"><span class="ja-only">予約</span><span class="en-only">Reserve</span></span>
+    </a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
